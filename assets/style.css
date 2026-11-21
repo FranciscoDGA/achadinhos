@@ -718,6 +718,103 @@ select {
   transform: scale(1.008);
 }
 
+/* ==========================================================================
+   CARROSSEL DE BANNERS (hero) — 3 slides estilo Mercado Livre
+   ========================================================================== */
+.hero-carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.hero-carousel-track {
+  display: flex;
+  transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+
+.hero-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 100%;
+}
+
+.hero-slide[hidden] {
+  display: none;
+}
+
+.hero-carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(17, 17, 17, 0.55);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  backdrop-filter: blur(3px);
+  transition: background-color 0.15s, transform 0.15s;
+}
+
+.hero-carousel-btn:hover {
+  background: rgba(17, 17, 17, 0.85);
+  transform: translateY(-50%) scale(1.06);
+}
+
+.hero-carousel-prev {
+  left: 16px;
+}
+
+.hero-carousel-next {
+  right: 16px;
+}
+
+.hero-carousel-dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 14px;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.hero-carousel-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.65);
+  cursor: pointer;
+  transition: width 0.25s, background-color 0.25s;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+.hero-carousel-dot.is-active {
+  width: 26px;
+  background: var(--ml-yellow);
+}
+
+@media (max-width: 600px) {
+  .hero-carousel-btn {
+    display: none;
+  }
+
+  .hero-carousel-dots {
+    bottom: 18px;
+    gap: 7px;
+  }
+}
+
 .banner-placeholder-slot {
   width: 100%;
   min-height: 240px;
@@ -1418,6 +1515,66 @@ select {
 
 .empty-reset-secondary {
   max-width: 280px;
+}
+
+/* --- Estado vazio reformulado: sugestões da vitrine + hierarquia de ações --- */
+.empty-state .reset-filters-btn.empty-reset-secondary {
+  width: auto;
+  max-width: 100%;
+  background-color: var(--ml-yellow);
+  color: var(--ml-dark);
+  border: none;
+  border-radius: 999px;
+  padding: 13px 26px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  box-shadow: 0 4px 14px rgba(255, 230, 0, 0.35);
+  transition: background-color 0.15s, transform 0.15s;
+}
+
+.empty-state .reset-filters-btn.empty-reset-secondary:hover {
+  background-color: var(--ml-yellow-hover);
+  color: var(--ml-dark);
+  border: none;
+  transform: translateY(-2px);
+}
+
+/* Link do Mercado Livre vira saída secundária discreta dentro do estado vazio */
+.empty-ml-search-btn.empty-ml-search-btn--secondary {
+  background: transparent;
+  color: #1D4ED8;
+  box-shadow: none;
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 6px 8px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.empty-ml-search-btn.empty-ml-search-btn--secondary:hover {
+  background: transparent;
+  color: #0050B3;
+  transform: none;
+}
+
+.empty-suggestions {
+  margin: 24px auto 6px;
+  max-width: 1200px;
+}
+
+.empty-suggestions-label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.empty-suggestion-grid {
+  text-align: left;
 }
 
 .ml-search-more-banner {

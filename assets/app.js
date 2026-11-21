@@ -11,71 +11,87 @@
 
   const FAVORITES_STORAGE_KEY = 'achadinhos_ml_favorites_v1';
 
+  // A home abre com este preset por padrão (sem escrever nada na URL):
+  // quem abrir a raíz do site vê primeiro a vitrine de Black Friday.
+  const HOME_DEFAULT_PRESET = 'bf';
+
   // Ícones e dicas de "Compra Sem Erro" das 11 categorias da vitrine (10 oficiais do ML + Black Friday)
+  // keywords: termos usados para sugerir a categoria certa quando a busca não encontra nada na vitrine
   const CATEGORY_META = {
     'Games': {
       icon: '🎮',
       shortName: 'Games',
+      keywords: ['jogo', 'jogos', 'gamer', 'videogame', 'playstation', 'ps5', 'ps4', 'xbox', 'nintendo', 'console', 'controle', 'gift card'],
       cardTip: '🎮 Confira plataforma ou região da conta no ML',
       categoryAlert: 'Dica de Compra Consciente: Para gift cards e jogos digitais, confirme a região da sua conta; para acessórios, verifique a compatibilidade com seu console/PC.'
     },
     'Eletrodomésticos': {
       icon: '🍳',
       shortName: 'Eletrodomésticos',
+      keywords: ['geladeira', 'fogao', 'forno', 'air fryer', 'fritadeira', 'liquidificador', 'chaleira', 'batedeira', 'sanduicheira', 'ventilador', 'aspirador', 'lava loucas', 'lava e seca', 'microondas', 'purificador', 'cooktop', 'panela', 'eletrodomestico'],
       cardTip: '⚡ Confira a voltagem (110V ou 220V) no anúncio',
       categoryAlert: 'Evite devoluções: Antes de finalizar no Mercado Livre, selecione a voltagem correta da sua tomada (110V ou 220V) e confira as dimensões do aparelho.'
     },
     'Ferramentas': {
       icon: '🛠️',
       shortName: 'Ferramentas',
+      keywords: ['furadeira', 'parafusadeira', 'rocadeira', 'serra', 'lavadoua', 'alta pressao', 'compressor', 'chave', 'martelo', 'ferramenta', 'broca', 'maleta', 'pintura', 'grama', 'soprador', 'tinta'],
       cardTip: '⚡ Confira voltagem/bateria e itens da maleta',
       categoryAlert: 'Evite devoluções: Verifique no anúncio a voltagem (110V/220V ou Bivolt) e a lista exata de brocas, baterias ou acessórios inclusos na embalagem.'
     },
     'Beleza e Cuidado Pessoal': {
       icon: '🧴',
       shortName: 'Beleza e Cuidado',
+      keywords: ['creme', 'skincare', 'pele', 'hidratante', 'protetor solar', 'perfume', 'maquiagem', 'shampoo', 'condicionador', 'barba', 'cabelo', 'secador', 'escova', 'desodorante', 'colonia', 'sabonete'],
       cardTip: '🧴 Confira volume/peso e avaliações de uso',
       categoryAlert: 'Dica de Compra Consciente: Para aparelhos elétricos (secadores/escovas), confira a voltagem; para cosméticos, verifique a volumetria (ml/g) na descrição.'
     },
     'Celulares e Telefones': {
       icon: '📱',
       shortName: 'Celulares e Telefones',
+      keywords: ['celular', 'smartphone', 'capinha', 'chip', 'tablet', 'iphone', 'galaxy', 'moto g', 'bateria celular', 'tela quebrada'],
       cardTip: '📱 Confira memória (GB/RAM) na ficha técnica',
       categoryAlert: 'Compra Segura: Confira a capacidade de armazenamento (GB), memória RAM e se o vendedor possui termômetro verde ou selo de Loja Oficial.'
     },
     'Informática': {
       icon: '💻',
       shortName: 'Informática',
+      keywords: ['notebook', 'teclado', 'mouse', 'impressora', 'monitor', 'webcam', 'ssd', 'filamento', 'cadeira gamer', 'computador', 'mousepad', 'memoria ram', 'gabinete'],
       cardTip: '💻 Confira conexões e especificações técnicas',
       categoryAlert: 'Dica de Compra Consciente: Verifique conexões (USB, HDMI, Wi-Fi), sistema operacional e requisitos de compatibilidade na ficha técnica do anúncio.'
     },
     'Eletrônicos, Áudio e Vídeo': {
       icon: '🎧',
       shortName: 'Eletrônicos e Áudio',
+      keywords: ['tv', 'televisor', 'caixa de som', 'bluetooth', 'projetor', 'suporte de tv', 'suporte tv', 'barra de som', 'microfone', 'coluna', 'fone bluetooth', 'pilha'],
       cardTip: '🔌 Confira conexões e polegadas compatíveis',
       categoryAlert: 'Evite erros de compatibilidade: Em suportes de TV, confira o padrão VESA e polegadas; em cabos e áudio, verifique o tipo de entrada do seu aparelho.'
     },
     'Esportes e Fitness': {
       icon: '⚽',
       shortName: 'Esportes e Fitness',
+      keywords: ['creatina', 'whey', 'proteina', 'academia', 'treino', 'caminhada', 'corrida', 'bicicleta', 'suplemento', 'halter', 'yoga', 'futebol', 'pesca', 'emagrecer', 'fitness'],
       cardTip: '🏅 Confira peso/tamanho e tabela nutricional',
       categoryAlert: 'Dica de Compra Consciente: Em suplementos, verifique o peso líquido (g/kg) e sabor selecionado; em equipamentos, confira o tamanho ou carga suportada.'
     },
     'Calçados, Roupas e Bolsas': {
       icon: '👕',
       shortName: 'Calçados e Moda',
+      keywords: ['tenis', 'camisa', 'camiseta', 'calca', 'short', 'vestido', 'bolsa', 'chinelo', 'roupa', 'meia', 'cueca', 'moletom', 'jaqueta', 'legging', 'cinto', 'mochila'],
       cardTip: '📏 Confira a tabela de medidas (cm) no anúncio',
       categoryAlert: 'Evite trocas de numeração: Consulte o Guia de Tamanhos (em centímetros) dentro do anúncio do Mercado Livre e veja nos comentários se a forma é normal.'
     },
     'Acessórios para Veículos': {
       icon: '🛞',
       shortName: 'Acessórios Veículos',
+      keywords: ['carro', 'moto', 'pneu', 'veiculo', 'scanner', 'obd', 'capa de chuva', 'palheta', 'pedagio', 'tag', 'som automotivo', 'para brisa', 'motoboy'],
       cardTip: '🚗 Confirme ano/modelo do seu veículo no ML',
       categoryAlert: 'Evite devoluções: Use o verificador de compatibilidade de veículos do Mercado Livre ou confirme nas perguntas se a peça atende ao ano/modelo do seu carro ou moto.'
     },
     'Black Friday': {
       icon: '🖤',
       shortName: 'Black Friday',
+      keywords: ['black friday', 'desconto', 'promocao', 'oferta', 'queima', 'ofertas'],
       cardTip: '🖤 Confira o desconto real: compare preço antes e depois no anúncio',
       categoryAlert: 'Black Friday: Compare o preço de antes e depois do desconto, confira o frete para o seu CEP e valide se a oferta é do vendedor oficial antes de finalizar a compra.'
     }
@@ -122,6 +138,9 @@
     emptyStateDesc: document.getElementById('emptyStateDesc'),
     emptyMlSearchBtn: document.getElementById('emptyMlSearchBtn'),
     emptyMlSearchBtnText: document.getElementById('emptyMlSearchBtnText'),
+    emptySuggestions: document.getElementById('emptySuggestions'),
+    emptySuggestionsLabel: document.getElementById('emptySuggestionsLabel'),
+    emptySuggestionGrid: document.getElementById('emptySuggestionGrid'),
     activeSectionTitle: document.getElementById('activeSectionTitle'),
     resultsCounterText: document.getElementById('resultsCounterText'),
     leadersGrid: document.getElementById('leadersGrid'),
@@ -409,13 +428,20 @@
 
   function getShareableSelectionUrl() {
     const base = getBaseSiteUrl();
+
+    // Estado padrão da home (Black Friday): link limpo, sem parâmetros —
+    // quem abrir a raíz do site vê exatamente a mesma seleção.
+    if (!state.searchQuery && !state.onlyFavorites && state.activePreset === HOME_DEFAULT_PRESET) {
+      return base;
+    }
+
     const params = new URLSearchParams();
 
     if (state.searchQuery && state.searchQuery.trim() !== '') {
       params.set('busca', state.searchQuery.trim());
     } else if (state.selectedCategory && state.selectedCategory !== 'all') {
       params.set('categoria', state.selectedCategory);
-    } else if (state.activePreset && state.activePreset !== 'all') {
+    } else if (state.activePreset && state.activePreset !== '') {
       params.set('filtro', state.activePreset);
     }
 
@@ -608,7 +634,7 @@
     }
 
     if (filtroParam) {
-      const validPresets = ['top1', 'top3', 'under50', 'under100', 'home', 'tech', 'wellness', 'bf'];
+      const validPresets = ['all', 'top1', 'top3', 'under50', 'under100', 'home', 'tech', 'wellness', 'bf'];
       if (validPresets.includes(filtroParam)) {
         applySmartPreset(filtroParam);
         return true;
@@ -910,6 +936,83 @@
     return filtered;
   }
 
+  // =========================================================================
+  // SUGESTÕES NO ESTADO VAZIO DA BUSCA (mantém o visitante navegando no site)
+  // =========================================================================
+  function normalizeSearchText(text) {
+    return String(text || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase();
+  }
+
+  function hideEmptyStateSuggestions() {
+    if (els.emptySuggestions) els.emptySuggestions.hidden = true;
+    if (els.emptySuggestionGrid) els.emptySuggestionGrid.innerHTML = '';
+  }
+
+  /**
+   * Monta sugestões da própria vitrine quando a busca não encontra o termo:
+   * 1) produtos cujo nome bate com algum termo da busca;
+   * 2) produtos das categorias relacionadas por palavra-chave (ex.: "roçadeira" → Ferramentas);
+   * 3) fallback: campeões de vendas (1º lugar de cada categoria).
+   */
+  function renderEmptyStateSuggestions(query) {
+    if (!els.emptySuggestions || !els.emptySuggestionGrid) return;
+
+    const q = normalizeSearchText(query);
+    const tokens = q.split(/[^a-z0-9]+/).filter((t) => t.length >= 3);
+
+    const byName = state.products.filter((p) => {
+      const name = normalizeSearchText(p.name);
+      return tokens.some((t) => name.includes(t));
+    });
+
+    const relatedCategories = Object.keys(CATEGORY_META).filter((cat) => {
+      const keywords = CATEGORY_META[cat].keywords || [];
+      return keywords.some((k) => q.includes(k));
+    });
+    const byCategory = state.products.filter((p) => relatedCategories.includes(p.category));
+
+    const picked = [];
+    const seen = new Set();
+    const push = (p) => {
+      if (!p || picked.length >= 6 || seen.has(Number(p.id))) return;
+      seen.add(Number(p.id));
+      picked.push(p);
+    };
+    byName.forEach(push);
+    byCategory.forEach(push);
+
+    const nameHits = byName.length > 0;
+    const categoryHits = byCategory.length > 0;
+
+    // Fallback: campeões de vendas (1º lugar de cada categoria)
+    if (picked.length < 6) {
+      state.products.filter((p) => Number(p.rank) === 1).forEach(push);
+    }
+
+    if (picked.length === 0) {
+      hideEmptyStateSuggestions();
+      return;
+    }
+
+    els.emptySuggestions.hidden = false;
+    if (els.emptySuggestionsLabel) {
+      if (nameHits) {
+        els.emptySuggestionsLabel.textContent = `🎯 Encontramos algo parecido com "${query}" na vitrine:`;
+      } else if (categoryHits) {
+        const catNames = relatedCategories
+          .map((c) => (CATEGORY_META[c] && CATEGORY_META[c].shortName) || c)
+          .join(', ');
+        els.emptySuggestionsLabel.textContent = `🎯 Veja o que temos em ${catNames} que pode interessar:`;
+      } else {
+        els.emptySuggestionsLabel.textContent = '🏆 Os campeões de vendas enquanto isso:';
+      }
+    }
+    els.emptySuggestionGrid.innerHTML = picked.map(createProductCardHtml).join('');
+  }
+
   function renderProducts() {
     const filtered = getFilteredProducts();
     syncUrlWithState();
@@ -965,18 +1068,21 @@
 
       if (trimmedQuery) {
         if (els.emptyStateTitle) {
-          els.emptyStateTitle.textContent = `Não encontrou "${trimmedQuery}" nos 110 da vitrine?`;
+          els.emptyStateTitle.textContent = `Ainda não temos "${trimmedQuery}" na nossa curadoria`;
         }
         if (els.emptyStateDesc) {
-          els.emptyStateDesc.textContent = `Sem problemas! Clique no botão abaixo para ver todas as ofertas, preços e avaliações de "${trimmedQuery}" direto na busca oficial do Mercado Livre:`;
+          els.emptyStateDesc.textContent =
+            'Sem problema — nossa seleção é enxuta de propósito: só os 110 mais vendidos do Mercado Livre. Dá uma olhada nestes achadinhos enquanto você decide:';
         }
         if (els.emptyMlSearchBtn) {
           els.emptyMlSearchBtn.href = buildMlSearchAffiliateUrl(trimmedQuery);
         }
         if (els.emptyMlSearchBtnText) {
-          els.emptyMlSearchBtnText.textContent = `Ver ofertas de "${trimmedQuery}" no Mercado Livre →`;
+          els.emptyMlSearchBtnText.textContent = `Não achou "${trimmedQuery}"? Veja o catálogo completo no Mercado Livre →`;
         }
+        renderEmptyStateSuggestions(trimmedQuery);
       } else if (state.onlyFavorites) {
+        hideEmptyStateSuggestions();
         if (els.emptyStateTitle) {
           els.emptyStateTitle.textContent = 'Você ainda não salvou produtos nos Favoritos ❤️';
         }
@@ -990,6 +1096,7 @@
           els.emptyMlSearchBtnText.textContent = 'Explorar Mais Vendidos no Mercado Livre →';
         }
       } else {
+        hideEmptyStateSuggestions();
         if (els.emptyStateTitle) {
           els.emptyStateTitle.textContent = 'Nenhum produto encontrado com esses filtros';
         }
@@ -1007,6 +1114,7 @@
     }
 
     els.emptyState.hidden = true;
+    hideEmptyStateSuggestions();
 
     const searchMoreBannerHtml = trimmedQuery
       ? `
@@ -1537,9 +1645,147 @@
   // =========================================================================
   // INICIALIZAÇÃO E CARREGAMENTO DO PRODUCTS.JSON
   // =========================================================================
+  // =========================================================================
+  // CARROSSEL DE BANNERS DO HERO (3 slides: troca automática + setas + swipe)
+  // =========================================================================
+  function initHeroCarousel() {
+    const carousel = document.getElementById('heroCarousel');
+    const track = document.getElementById('heroCarouselTrack');
+    if (!carousel || !track) return;
+
+    const slides = Array.from(track.querySelectorAll('.hero-slide'));
+    const dots = Array.from(document.querySelectorAll('#heroCarouselDots .hero-carousel-dot'));
+    const prevBtn = document.getElementById('heroCarouselPrev');
+    const nextBtn = document.getElementById('heroCarouselNext');
+    if (slides.length < 2) return;
+
+    let index = 0;
+    let timer = null;
+    const AUTOPLAY_MS = 5000;
+
+    const visibleSlides = () => slides.filter((s) => !s.hidden);
+
+    function goTo(target) {
+      const total = slides.length;
+      if (visibleSlides().length === 0) {
+        // Todas as artes falharam → mostra o fallback em HTML
+        const fallback = document.getElementById('heroFallbackWrap');
+        const container = document.getElementById('heroBannerContainer');
+        if (fallback) fallback.style.display = 'grid';
+        if (container) container.classList.remove('hero-banner--image-mode');
+        carousel.style.display = 'none';
+        stopAuto();
+        return;
+      }
+
+      let i = ((target % total) + total) % total;
+      let guard = 0;
+      while (slides[i].hidden && guard < total) {
+        i = (i + 1) % total;
+        guard += 1;
+      }
+      if (slides[i].hidden) return;
+
+      index = i;
+      track.style.transform = `translateX(-${slides[index].offsetLeft}px)`;
+      slides.forEach((s, n) => s.classList.toggle('is-active', n === index));
+      dots.forEach((d, n) => d.classList.toggle('is-active', n === index));
+    }
+
+    function next() {
+      goTo(index + 1);
+    }
+
+    function prev() {
+      goTo(index - 1);
+    }
+
+    function stopAuto() {
+      if (timer) {
+        clearInterval(timer);
+        timer = null;
+      }
+    }
+
+    function startAuto() {
+      stopAuto();
+      if (visibleSlides().length < 2) return;
+      timer = setInterval(() => {
+        if (!document.hidden) goTo(index + 1);
+      }, AUTOPLAY_MS);
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', () => {
+        next();
+        startAuto();
+      });
+    }
+    if (prevBtn) {
+      prevBtn.addEventListener('click', () => {
+        prev();
+        startAuto();
+      });
+    }
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        goTo(Number(dot.getAttribute('data-slide-to')));
+        startAuto();
+      });
+    });
+
+    // Pausa a troca automática enquanto o mouse/foco está sobre o banner
+    carousel.addEventListener('mouseenter', stopAuto);
+    carousel.addEventListener('mouseleave', startAuto);
+    carousel.addEventListener('focusin', stopAuto);
+    carousel.addEventListener('focusout', startAuto);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stopAuto();
+      else startAuto();
+    });
+
+    // Swipe no mobile (arrastar para os lados)
+    let touchStartX = 0;
+    let touchDeltaX = 0;
+    carousel.addEventListener(
+      'touchstart',
+      (e) => {
+        touchStartX = e.touches[0].clientX;
+        touchDeltaX = 0;
+        stopAuto();
+      },
+      { passive: true }
+    );
+    carousel.addEventListener(
+      'touchmove',
+      (e) => {
+        touchDeltaX = e.touches[0].clientX - touchStartX;
+      },
+      { passive: true }
+    );
+    carousel.addEventListener('touchend', () => {
+      if (Math.abs(touchDeltaX) > 45) {
+        if (touchDeltaX < 0) next();
+        else prev();
+      }
+      startAuto();
+    });
+
+    // Recalcula a posição do slide atual ao redimensionar a janela
+    let resizeTimer = null;
+    window.addEventListener('resize', () => {
+      if (resizeTimer) clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => goTo(index), 150);
+    });
+
+    goTo(0);
+    startAuto();
+  }
+
   async function init() {
     loadFavorites();
     bindEvents();
+    initHeroCarousel();
 
     try {
       const response = await fetch('products.json', { cache: 'no-cache' });
@@ -1564,6 +1810,8 @@
       }
 
       const hadUrlFilter = applyUrlParamsOnLoad();
+      // Sem parâmetros na URL, a home abre mostrando só a Black Friday
+      if (!hadUrlFilter) applySmartPreset(HOME_DEFAULT_PRESET);
       renderNavigationAndCategories();
       renderProducts();
       // As seções seguintes rodam em tasks separadas (setTimeout) para não

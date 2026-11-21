@@ -13,8 +13,9 @@
  *     caso contrário aborta com código != 0 e nada é alterado.
  *
  * Uso:
- *   node scripts/update-products.js            # grava products.json
- *   node scripts/update-products.js --dry-run  # só mostra o resumo
+ *   node scripts/update-products.js               # grava products.json (11 categorias)
+ *   node scripts/update-products.js --only-bf     # atualiza SÓ a categoria Black Friday
+ *   node scripts/update-products.js --dry-run     # só mostra o resumo
  */
 'use strict';
 
@@ -44,6 +45,8 @@ const REQUIRED_CATEGORIES = [
 ];
 
 const DRY_RUN = process.argv.includes('--dry-run');
+const ONLY_BF = process.argv.includes('--only-bf');
+const ONLY_CATEGORY = ONLY_BF ? 'Black Friday' : null;
 const PRODUCTS_FILE = path.join(__dirname, '..', 'products.json');
 
 // ---------------------------------------------------------------------------
@@ -251,11 +254,14 @@ function todayBR() {
   return `${dd}/${mm}/${yyyy}`;
 }
 
-function rebuild(existing, groups) {
+function rebuild(existing, groups, onlyCategory = null) {
   const consultedAt = todayBR();
   const problems = [];
 
-  for (const category of REQUIRED_CATEGORIES) {
+  // Com --only-bf validamos somente a categoria Black Friday;
+  // as demais categorias do arquivo são preservadas sem alteração.
+  const categoriesToCheck = onlyCategory ? [onlyCategory] : REQUIRED_CATEGORIES;
+  for (const category of categoriesToCheck) {
     const list = groups.get(category);
     if (!list || list.length < TOP_N) {
       problems.push(
@@ -283,6 +289,12 @@ function rebuild(existing, groups) {
   const result = [];
 
   for (const category of categoryOrder) {
+    // Categorias fora do escopo da atualização: mantém como estão
+    if (onlyCategory && category !== onlyCategory) {
+      result.push(...existing.filter((p) => p.category === category));
+      continue;
+    }
+
     const list = groups.get(category) || [];
     const top = list.slice(0, TOP_N);
     const existingByMlb = new Map(
@@ -333,20 +345,33 @@ function rebuild(existing, groups) {
 // MAIN
 // ---------------------------------------------------------------------------
 async function main() {
-  console.log('Baixando páginas do Mercado Livre...');
-  const [htmlMaisVendidos, htmlBlackFriday] = await Promise.all([
-    fetchHtml(URL_MAIS_VENDIDOS),
-    fetchHtml(URL_BLACK_FRIDAY)
-  ]);
+  console.log(
+    ONLY_BF
+      ? 'Baixando página de Black Friday do Mercado Livre (--only-bf)...'
+      : 'Baixando páginas do Mercado Livre...'
+  );
+
+  let htmlMaisVendidos = null;
+  let htmlBlackFriday = null;
+  if (ONLY_BF) {
+    htmlBlackFriday = await fetchHtml(URL_BLACK_FRIDAY);
+  } else {
+    [htmlMaisVendidos, htmlBlackFriday] = await Promise.all([
+      fetchHtml(URL_MAIS_VENDIDOS),
+      fetchHtml(URL_BLACK_FRIDAY)
+    ]);
+  }
 
   const groups = new Map();
 
-  // Mais Vendidos: uma seção por categoria oficial
-  const mvGroups = groupByCategory(htmlMaisVendidos);
-  console.log(
-    ` mais-vendidos: ${mvGroups.size} categorias, ${[...mvGroups.values()].reduce((n, l) => n + l.length, 0)} produtos`
-  );
-  for (const [category, list] of mvGroups) groups.set(category, list);
+  // Mais Vendidos: uma seção por categoria oficial (pulado no modo --only-bf)
+  if (htmlMaisVendidos) {
+    const mvGroups = groupByCategory(htmlMaisVendidos);
+    console.log(
+      ` mais-vendidos: ${mvGroups.size} categorias, ${[...mvGroups.values()].reduce((n, l) => n + l.length, 0)} produtos`
+    );
+    for (const [category, list] of mvGroups) groups.set(category, list);
+  }
 
   // Black Friday: preferimos a seção "Mais Vendidos" da promoção (ranking real)
   const bfSections = parseSectionsWithCards(htmlBlackFriday);
@@ -360,7 +385,7 @@ async function main() {
   );
 
   const existing = JSON.parse(fs.readFileSync(PRODUCTS_FILE, 'utf8'));
-  const { products, stats, consultedAt } = rebuild(existing, groups);
+  const { products, stats, consultedAt } = rebuild(existing, groups, ONLY_CATEGORY);
 
   console.log(`\nResumo da atualização (data ${consultedAt}):`);
   for (const category of REQUIRED_CATEGORIES) {
