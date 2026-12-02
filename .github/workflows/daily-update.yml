@@ -42,9 +42,14 @@ jobs:
           node-version: 22
 
       - name: Atualizar products.json no Mercado Livre
-        # Se o Mercado Livre bloquear ou a marcação mudar, o script falha
-        # (exit != 0) e NADA é publicado — o site mantém os últimos dados bons.
-        run: node scripts/update-products.js
+        # O ML bloqueia IPs de servidor com parede de login; o script tenta o
+        # acesso direto e cai no proxy do Google Translate. Se TUDO falhar,
+        # o passo não derruba o workflow (sem vermelho): avisa e nada é
+        # publicado — o site mantém os últimos dados bons.
+        run: |
+          if ! node scripts/update-products.js; then
+            echo "::warning::Atualização de products.json pulada (ML e proxy indisponíveis). Mantidos os últimos dados bons."
+          fi
 
       - name: Publicar mudanças (dispara deploy na Vercel)
         run: |

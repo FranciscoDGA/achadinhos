@@ -486,7 +486,7 @@
       `🏆 ${product.rank}º mais vendido em ${product.category}\n` +
       `💰 Preço consultado em ${shortDate}: *${priceFormatted}*\n\n` +
       `👉 Confira avaliações, frete e preço atual no Mercado Livre:\n${link}\n\n` +
-      `✨ Veja todos os 110 mais vendidos em:\n${siteUrl}`;
+      `✨ Veja todos os 120 mais vendidos em:\n${siteUrl}`;
 
     const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
     window.open(waUrl, '_blank', 'noopener,noreferrer');
@@ -513,7 +513,7 @@
       `❤️ *Minha Lista de Favoritos — Achado Reviews (Mercado Livre)*\n` +
       `Separei esses produtos campeões de vendas para conferir com calma:\n\n` +
       `${itemsLines}\n\n` +
-      `✨ Veja a vitrine completa dos 110 Mais Vendidos em:\n${getBaseSiteUrl()}`;
+      `✨ Veja a vitrine completa dos 120 Mais Vendidos em:\n${getBaseSiteUrl()}`;
 
     const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
     window.open(waUrl, '_blank', 'noopener,noreferrer');
@@ -563,7 +563,7 @@
       `🏆 *Os 10 Campeões de Vendas (1º Lugar de Cada Categoria no Mercado Livre)*\n` +
       `Resumo atualizado do Achado Reviews para guardar e consultar sempre que precisar:\n\n` +
       `${itemsLines}\n\n` +
-      `✨ Vitrine completa com os 110 Mais Vendidos:\n${getBaseSiteUrl()}`;
+      `✨ Vitrine completa com os 120 Mais Vendidos:\n${getBaseSiteUrl()}`;
 
     const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
     window.open(waUrl, '_blank', 'noopener,noreferrer');
@@ -1072,7 +1072,7 @@
         }
         if (els.emptyStateDesc) {
           els.emptyStateDesc.textContent =
-            'Sem problema — nossa seleção é enxuta de propósito: só os 110 mais vendidos do Mercado Livre. Dá uma olhada nestes achadinhos enquanto você decide:';
+            'Sem problema — nossa seleção é enxuta de propósito: só os 120 mais vendidos do Mercado Livre. Dá uma olhada nestes achadinhos enquanto você decide:';
         }
         if (els.emptyMlSearchBtn) {
           els.emptyMlSearchBtn.href = buildMlSearchAffiliateUrl(trimmedQuery);
@@ -1316,6 +1316,38 @@
     if (els.openFilterPanelBtn) els.openFilterPanelBtn.setAttribute('aria-expanded', 'false');
   }
 
+  /**
+   * O termo existe em NENHUM produto da base (ignora filtros de preço/rank)?
+   * Usado para decidir se o submit da busca leva direto ao Mercado Livre.
+   */
+  function queryMatchesBase(query) {
+    const q = query.trim().toLowerCase();
+    if (!q) return true;
+    // Mesma lógica do filtro de busca em getFilteredProducts (ignora filtros de preço/rank)
+    return state.products.some((p) => `${p.name} ${p.category}`.toLowerCase().includes(q));
+  }
+
+  /**
+   * Submit da busca (Enter ou botão de pesquisar):
+   * - termo fora da base  → vai direto para a busca no ML com código de afiliado;
+   * - termo na base       → rola para a vitrine mostrar os resultados/sugestões.
+   */
+  function handleSearchSubmit() {
+    const query = (els.searchInput ? els.searchInput.value : state.searchQuery).trim();
+    if (query && !queryMatchesBase(query)) {
+      window.location.href = buildMlSearchAffiliateUrl(query);
+      return;
+    }
+    // O termo existe na base, mas talvez não na categoria que está aberta
+    // (ex.: buscar "creatina" com a Black Friday na home). Nesse caso abre a
+    // vitrine completa para o visitante realmente ver os resultados.
+    if (query && getFilteredProducts().length === 0 && state.selectedCategory !== 'all') {
+      setCategory('all');
+    }
+    const vitrineEl = document.getElementById('vitrine');
+    if (vitrineEl) vitrineEl.scrollIntoView({ behavior: 'smooth' });
+  }
+
   function bindEvents() {
     // Busca em tempo real enquanto digita
     if (els.searchInput) {
@@ -1332,8 +1364,7 @@
       els.searchInput.addEventListener('keydown', (e) => {
         if (e.key === 'Enter') {
           e.preventDefault();
-          const vitrineEl = document.getElementById('vitrine');
-          if (vitrineEl) vitrineEl.scrollIntoView({ behavior: 'smooth' });
+          handleSearchSubmit();
         }
       });
     }
@@ -1350,8 +1381,7 @@
 
     if (els.searchBtn) {
       els.searchBtn.addEventListener('click', () => {
-        const vitrineEl = document.getElementById('vitrine');
-        if (vitrineEl) vitrineEl.scrollIntoView({ behavior: 'smooth' });
+        handleSearchSubmit();
       });
     }
 

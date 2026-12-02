@@ -30,6 +30,46 @@ const URL_BLACK_FRIDAY = 'https://www.mercadolivre.com.br/black-friday';
 const TOP_N = 10;
 const FETCH_TRIES = 3;
 
+// O Mercado Livre bloqueia IPs de servidores e datacenters com uma parede de
+// login (302 -> /gz/account-verification), o que derrubava o CI diário.
+// Fallback: a mesma página servida pelo proxy público do Google Translate
+// (www-<host>.translate.goog), que busca o conteúdo pelo IP do Google e
+// devolve a marcação original do ML praticamente intacta.
+const TRANSLATE_HOST = 'www-mercadolivre-com-br.translate.goog';
+const TRANSLATE_QUERY = '_x_tr_sl=pt&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp';
+
+function toTranslateUrl(url) {
+  const u = new URL(url);
+  return `https://${TRANSLATE_HOST}${u.pathname}?${TRANSLATE_QUERY}`;
+}
+
+/** Desfaz a reescrita do proxy translate.goog (host + parâmetros _x_tr_*). */
+function normalizeMlUrl(rawUrl) {
+  let out = String(rawUrl);
+  // Forma "website": o Google não reescreve o host, só embrulha a URL alvo.
+  if (out.includes('translate.google.com/website')) {
+    try {
+      const target = new URL(out).searchParams.get('u');
+      if (target) out = target;
+    } catch (error) {
+      /* URL malformada: mantém como está */
+    }
+  }
+  if (out.includes('.translate.goog')) {
+    out = out.replace(`https://${TRANSLATE_HOST}`, 'https://www.mercadolivre.com.br');
+    try {
+      const parsed = new URL(out);
+      for (const key of [...parsed.searchParams.keys()]) {
+        if (key.startsWith('_x_tr_')) parsed.searchParams.delete(key);
+      }
+      out = parsed.toString();
+    } catch (error) {
+      /* URL relativa ou malformada: mantém como está */
+    }
+  }
+  return out;
+}
+
 const REQUIRED_CATEGORIES = [
   'Games',
   'Eletrodomésticos',
@@ -53,28 +93,44 @@ const PRODUCTS_FILE = path.join(__dirname, '..', 'products.json');
 // FETCH
 // ---------------------------------------------------------------------------
 async function fetchHtml(url) {
+  const sources = [
+    { label: 'direto', href: url, tries: FETCH_TRIES },
+    // Página grande (1,8 MB) costuma dar 408 se baixada em paralelo com outra:
+    // por isso mais tentativas e timeout maior no proxy.
+    { label: 'proxy translate.goog', href: toTranslateUrl(url), tries: 5 }
+  ];
   let lastError = null;
-  for (let attempt = 1; attempt <= FETCH_TRIES; attempt++) {
-    try {
-      const response = await fetch(url, {
-        redirect: 'follow',
-        signal: AbortSignal.timeout(30000),
-        headers: {
-          'user-agent': USER_AGENT,
-          accept: 'text/html,application/xhtml+xml',
-          'accept-language': 'pt-BR,pt;q=0.9'
+
+  for (const source of sources) {
+    for (let attempt = 1; attempt <= source.tries; attempt++) {
+      try {
+        const response = await fetch(source.href, {
+          redirect: 'follow',
+          signal: AbortSignal.timeout(source.label === 'direto' ? 30000 : 60000),
+          headers: {
+            'user-agent': USER_AGENT,
+            accept: 'text/html,application/xhtml+xml',
+            'accept-language': 'pt-BR,pt;q=0.9'
+          }
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const html = await response.text();
+        if (html.includes('account-verification')) {
+          // Parede de login do ML: repetir não adianta, vai para a próxima fonte.
+          throw new Error('parede de login do Mercado Livre (account-verification)');
         }
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const html = await response.text();
-      if (!html.includes('poly-card poly-card--grid-card')) {
-        throw new Error('HTML sem cards do Mercado Livre (bloqueio ou mudança de marcação)');
-      }
-      return html;
-    } catch (error) {
-      lastError = error;
-      console.error(`  tentativa ${attempt}/${FETCH_TRIES} falhou em ${url}: ${error.message}`);
-      if (attempt < FETCH_TRIES) {
+        if (!html.includes('poly-card poly-card--grid-card')) {
+          throw new Error('HTML sem cards do Mercado Livre (bloqueio ou mudança de marcação)');
+        }
+        if (source.label !== 'direto') {
+          console.log(`  fonte usada: ${source.label} (acesso direto bloqueado pelo ML)`);
+        }
+        return html;
+      } catch (error) {
+        lastError = error;
+        console.error(`  tentativa ${attempt}/${source.tries} falhou (${source.label}): ${error.message}`);
+        const wallHit = /account-verification/.test(error.message);
+        if (wallHit || attempt >= source.tries) break; // parede não muda: vai p/ próxima fonte
         await new Promise((resolve) => setTimeout(resolve, 3000 * attempt));
       }
     }
@@ -157,7 +213,7 @@ function parseCards(html) {
     const name = stripTags(block.slice(innerStart, innerEnd));
     if (!name) continue;
 
-    const rawUrl = decodeEntities(hrefMatch[1]).split('#')[0];
+    const rawUrl = normalizeMlUrl(decodeEntities(hrefMatch[1]).split('#')[0]);
     const mlbId = extractMlbId(rawUrl);
     if (!mlbId) continue;
 
@@ -327,8 +383,19 @@ function rebuild(existing, groups, onlyCategory = null) {
     });
 
     const topIds = new Set(top.map((c) => c.mlbId));
+
+    // Produtos manuais (`manual: true`) são curadoria própria da casa — ficam
+    // na vitrine mesmo fora do top-10 raspado (ex.: ranks 11–20 da Black
+    // Friday). Entram depois dos raspados e mantêm preço/data/id originais.
+    const manualExtras = existing.filter(
+      (p) => p.category === category && p.manual === true && !topIds.has(extractMlbId(p.affiliateUrl))
+    );
+    manualExtras.forEach((p, index) => {
+      result.push({ ...p, rank: top.length + index + 1 });
+    });
+
     const removed = existing
-      .filter((p) => p.category === category)
+      .filter((p) => p.category === category && p.manual !== true)
       .filter((p) => {
         const id = extractMlbId(p.affiliateUrl);
         return id && !topIds.has(id);
@@ -356,10 +423,9 @@ async function main() {
   if (ONLY_BF) {
     htmlBlackFriday = await fetchHtml(URL_BLACK_FRIDAY);
   } else {
-    [htmlMaisVendidos, htmlBlackFriday] = await Promise.all([
-      fetchHtml(URL_MAIS_VENDIDOS),
-      fetchHtml(URL_BLACK_FRIDAY)
-    ]);
+    // Em paralelo o proxy do Google devolve 408 nas páginas grandes — em série.
+    htmlMaisVendidos = await fetchHtml(URL_MAIS_VENDIDOS);
+    htmlBlackFriday = await fetchHtml(URL_BLACK_FRIDAY);
   }
 
   const groups = new Map();
