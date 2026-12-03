@@ -1013,6 +1013,51 @@
     els.emptySuggestionGrid.innerHTML = picked.map(createProductCardHtml).join('');
   }
 
+  /**
+   * JSON-LD ItemList de Product/Offer dos produtos visíveis na vitrine.
+   * O Google usa Product/Offer em rich results de preço; aqui os dados vêm
+   * do products.json que a CI atualiza 5x/dia (frescor de preço real).
+   */
+  function updateProductJsonLd(products) {
+    let el = document.getElementById('vitrine-product-schema');
+    if (!products || products.length === 0) {
+      if (el) el.remove();
+      return;
+    }
+    if (!el) {
+      el = document.createElement('script');
+      el.type = 'application/ld+json';
+      el.id = 'vitrine-product-schema';
+      document.head.appendChild(el);
+    }
+    const priceValidUntil = new Date(Date.now() + 7 * 86400000).toISOString().slice(0, 10);
+    el.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: (els.activeSectionTitle && els.activeSectionTitle.textContent) || 'Mais vendidos no Mercado Livre',
+      numberOfItems: products.length,
+      itemListElement: products.slice(0, 20).map((p, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: {
+          '@type': 'Product',
+          name: p.name,
+          image: p.image,
+          category: p.category,
+          url: p.affiliateUrl,
+          offers: {
+            '@type': 'Offer',
+            price: String(Number(p.price).toFixed(2)),
+            priceCurrency: 'BRL',
+            availability: 'https://schema.org/InStock',
+            url: p.affiliateUrl,
+            priceValidUntil: priceValidUntil
+          }
+        }
+      }))
+    });
+  }
+
   function renderProducts() {
     const filtered = getFilteredProducts();
     syncUrlWithState();
@@ -1065,6 +1110,7 @@
     if (filtered.length === 0) {
       els.emptyState.hidden = false;
       els.productsContainer.innerHTML = '';
+      updateProductJsonLd([]);
 
       if (trimmedQuery) {
         if (els.emptyStateTitle) {
@@ -1148,6 +1194,7 @@
         </div>
         ${searchMoreBannerHtml}
       `;
+      updateProductJsonLd(filtered);
       return;
     }
 
@@ -1193,6 +1240,7 @@
         ${searchMoreBannerHtml}
       `;
     }
+    updateProductJsonLd(filtered);
   }
 
   // =========================================================================

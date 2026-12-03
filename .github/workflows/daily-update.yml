@@ -51,14 +51,27 @@ jobs:
             echo "::warning::Atualização de products.json pulada (ML e proxy indisponíveis). Mantidos os últimos dados bons."
           fi
 
+      - name: Gerar feed RSS (feed.xml)
+        # Regenera o RSS a partir dos posts do blog — inclui posts novos e
+        # mantém o <lastBuildDate> fresco para leitores/agregadores.
+        run: node scripts/generate-feed.js
+
       - name: Publicar mudanças (dispara deploy na Vercel)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add products.json
+          git add products.json feed.xml
           if git diff --cached --quiet; then
             echo "Nenhuma alteração para publicar."
           else
             git commit -m "chore: atualiza preços e rankings ($(date -u +%d/%m/%Y))"
             git push
+          fi
+
+      - name: IndexNow (indexação rápida no Bing/Yandex)
+        # Avisa os buscadores IndexNow das URLs do sitemap. Falha aqui não
+        # derruba o workflow (o deploy já foi feito no passo anterior).
+        run: |
+          if ! node scripts/indexnow.js; then
+            echo "::warning::IndexNow falhou (não afeta o deploy)."
           fi
