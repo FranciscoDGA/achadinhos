@@ -155,4 +155,19 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://achadoreviews.com.br/blog/presentes-de-natal-ate-100/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://achadoreviews.com.br/blog/presentes-de-natal-ate-200/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://achadoreviews.com.br/blog/presentes-de-natal-pra-ela-ate-150/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
