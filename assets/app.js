@@ -236,6 +236,16 @@
       .replace(/'/g, '&#39;');
   }
 
+  // Slug da categoria para o link estático /categorias/<slug>/ (precisa bater com scripts/generate-category-pages.js)
+  function categorySlug(name) {
+    return String(name)
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/,/g, '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '');
+  }
+
   function getCategoryTip(categoryName) {
     const meta = CATEGORY_META[categoryName];
     return meta ? meta.cardTip : '✅ Confira descrição e avaliações no ML';
@@ -719,10 +729,10 @@
       state.categories.forEach((cat) => {
         const isActive = state.selectedCategory === cat.name;
         cardsHtml.push(
-          `<button type="button" role="tab" aria-selected="${isActive}" class="category-card-btn ${isActive ? 'active' : ''}" data-cat="${escapeHtml(cat.name)}">
+          `<a href="/categorias/${categorySlug(cat.name)}/" role="tab" aria-selected="${isActive}" class="category-card-btn ${isActive ? 'active' : ''}" data-cat="${escapeHtml(cat.name)}">
             <div class="cat-icon-box" aria-hidden="true">${cat.icon}</div>
             <span class="cat-card-name">${escapeHtml(cat.name)}</span>
-          </button>`
+          </a>`
         );
       });
       els.categoryCardsGrid.innerHTML = cardsHtml.join('');
@@ -1468,9 +1478,13 @@
 
     // Cliques globais (Categorias, Favoritos, WhatsApp, Comparador)
     document.addEventListener('click', (e) => {
-      // Categoria em qualquer botão com data-cat
+      // Categoria em qualquer botão/âncora com data-cat
       const catBtn = e.target.closest('[data-cat]');
       if (catBtn) {
+        // Cards da vitrine são <a href="/categorias/.../"> (rastreável pelo Google);
+        // o clique continua filtrando aqui — preventDefault mantém a UX.
+        // (âncoras #vitrine da gaveta seguem rolando normalmente)
+        if (catBtn.tagName === 'A' && catBtn.getAttribute('href').startsWith('/categorias/')) e.preventDefault();
         const cat = catBtn.getAttribute('data-cat');
         setCategory(cat, true);
         if (els.categoriesDropdownMenu) els.categoriesDropdownMenu.hidden = true;

@@ -1817,6 +1817,34 @@ select {
   color: #9CA3AF;
 }
 
+.footer-cats {
+  padding: 16px 0 4px;
+}
+
+.footer-cats h3 {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 10px;
+}
+
+.footer-cats ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.footer-cats a {
+  font-size: 0.82rem;
+  color: #9CA3AF;
+  transition: color 0.15s;
+}
+
+.footer-cats a:hover {
+  color: var(--ml-yellow);
+}
+
 .footer-disclaimer {
   padding: 18px 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);

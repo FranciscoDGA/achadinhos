@@ -56,11 +56,16 @@ jobs:
         # mantém o <lastBuildDate> fresco para leitores/agregadores.
         run: node scripts/generate-feed.js
 
+      - name: Gerar páginas de categoria (sitemap + llms incluídos)
+        # Páginas programáticas /categorias/<slug>/ a partir do products.json.
+        # Idempotente: só há commit se preços/rankings mudarem.
+        run: node scripts/generate-category-pages.js
+
       - name: Publicar mudanças (dispara deploy na Vercel)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add products.json feed.xml
+          git add products.json feed.xml categorias sitemap.xml llms.txt
           if git diff --cached --quiet; then
             echo "Nenhuma alteração para publicar."
           else
