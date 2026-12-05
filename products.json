@@ -31,7 +31,7 @@
   },
   {
     "name": "Console PlayStation 5 Slim Digital - Pacote Astro Bot e Gran Turismo 7 - Branco",
-    "price": 6359,
+    "price": 6174,
     "consultedAt": "05/12/2026",
     "category": "Games",
     "rank": 4,
@@ -361,7 +361,7 @@
   },
   {
     "name": "O Boticário Liz Flora Desodorante Colônia 100ml",
-    "price": 113,
+    "price": 94,
     "consultedAt": "05/12/2026",
     "category": "Beleza e Cuidado Pessoal",
     "rank": 7,
@@ -430,21 +430,11 @@
     "id": 42
   },
   {
-    "name": "Smartphone Motorola Moto G17 4g - 128gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia 600, Tela Fhd+ 60hz, Bateria 5200 Mah - Azul",
-    "price": 917,
-    "consultedAt": "05/12/2026",
-    "category": "Celulares e Telefones",
-    "rank": 4,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_773592-MLA105493148200_012026-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/smartphone-motorola-moto-g17-4g-128gb-4gb-ram-8gb-ram-boost-camera-50mp-sony-lytia-600-tela-fhd-60hz-bateria-5200-mah-azul/p/MLB65041642?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 46
-  },
-  {
     "name": "Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes Bluetooth 5.3 30H de Reprodução Resistência à Água 2 Mics IA para Chamadas Claras Personalização de Som via App Cor Preto",
     "price": 120,
     "consultedAt": "05/12/2026",
     "category": "Celulares e Telefones",
-    "rank": 5,
+    "rank": 4,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_730568-MLA99983575997_112025-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/fone-de-ouvido-soundcore-by-anker-p20i-graves-poderosos-e-impactantes-bluetooth-53-30h-de-reproducao-resistencia-agua-2-mics-ia-para-chamadas-claras-personalizacao-de-som-via-app-cor-preto/p/MLB24028629?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 316
@@ -454,7 +444,7 @@
     "price": 142,
     "consultedAt": "05/12/2026",
     "category": "Celulares e Telefones",
-    "rank": 6,
+    "rank": 5,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_719636-MLA99381510294_112025-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/power-bank-basike-20000mah-preto-carga-rapida-225w-para-iphone-e-samsung-com-cabos-embutidos-e-display/p/MLB50592250?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 171
@@ -464,7 +454,7 @@
     "price": 989,
     "consultedAt": "05/12/2026",
     "category": "Celulares e Telefones",
-    "rank": 7,
+    "rank": 6,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_701453-MLA115696737028_092026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/smartphone-motorola-moto-g37-5g-128gb-4gb-ram-8gb-ram-boost-camera-50mp-com-editor-magico-bateria-de-5200-mah-e-tela-67-120hz-nfc-azul-nautico/p/MLB78889321?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 317
@@ -474,7 +464,7 @@
     "price": 215,
     "consultedAt": "05/12/2026",
     "category": "Celulares e Telefones",
-    "rank": 8,
+    "rank": 7,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_967872-MLA87279987383_072025-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/samsung-galaxy-buds-core-branco/p/MLB52039200?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 375
@@ -484,7 +474,7 @@
     "price": 26,
     "consultedAt": "05/12/2026",
     "category": "Celulares e Telefones",
-    "rank": 9,
+    "rank": 8,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_767887-MLA120087704221_102026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/carregador-super-rapido-60w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-fast-plug/p/MLB80706033?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 270
@@ -494,10 +484,20 @@
     "price": 91,
     "consultedAt": "05/12/2026",
     "category": "Celulares e Telefones",
-    "rank": 10,
+    "rank": 9,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_955684-MLA122881419257_122026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/power-bank-20000mah-carregador-portatil-turbo-rapido-225w-display-digital-preto/p/MLB66497052?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 397
+  },
+  {
+    "name": "Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram Boost, 50mp Sony Ai Camera Ip68 Nfc - Cinza Vegan Leather",
+    "price": 1709,
+    "consultedAt": "05/12/2026",
+    "category": "Celulares e Telefones",
+    "rank": 10,
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/smartphone-motorola-edge-60-fusion-5g-256gb-8gb-ram8gb-ram-boost-50mp-sony-ai-camera-ip68-nfc-cinza-vegan-leather/p/MLB47245501?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 410
   },
   {
     "name": "Filamento 3D Petg Branco Premium Resistente Impressora 3D Master Print 1,75mm - 1kg",
@@ -816,7 +816,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 2,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_636204-MLB92283366432_092025-AB-tnis-kappa-park-20-original-unissex-caminhada-academia.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4049279695-tnis-kappa-park-20-original-unissex-caminhada-academia-_JM?searchVariation=190844890739#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_2_5fc6f1ab-91c9-470e-9f20-4f499c46e983&element_position=2&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4049279695-tnis-kappa-park-20-original-unissex-caminhada-academia-_JM?searchVariation=190844890749#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_2_50208be7-0a60-4664-affe-2244a25f38cd&element_position=2&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 83
   },
   {
@@ -826,7 +826,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 3,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_913708-MLB79953362788_102024-AB-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4096917772-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida-_JM?searchVariation=180150326585#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_3_5fc6f1ab-91c9-470e-9f20-4f499c46e983&element_position=3&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4096917772-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida-_JM?searchVariation=180150326587#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_3_50208be7-0a60-4664-affe-2244a25f38cd&element_position=3&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 328
   },
   {
@@ -836,7 +836,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 4,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_797944-MLB82978249605_032025-AB-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2794030545-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra-_JM?searchVariation=187166422261#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_4_5fc6f1ab-91c9-470e-9f20-4f499c46e983&element_position=4&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2794030545-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra-_JM?searchVariation=187166422265#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_4_50208be7-0a60-4664-affe-2244a25f38cd&element_position=4&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 183
   },
   {
@@ -856,7 +856,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 6,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-AB-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_JM?searchVariation=189765798027#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_6_5fc6f1ab-91c9-470e-9f20-4f499c46e983&element_position=6&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_JM?searchVariation=189766967905#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_6_50208be7-0a60-4664-affe-2244a25f38cd&element_position=6&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 88
   },
   {
@@ -866,7 +866,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 7,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_747746-MLB114087021168_072026-AB-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5532075156-tnis-kappa-pulse-rx-unissex-corrida-conforto-_JM?searchVariation=200557607871#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_7_5fc6f1ab-91c9-470e-9f20-4f499c46e983&element_position=7&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5532075156-tnis-kappa-pulse-rx-unissex-corrida-conforto-_JM?searchVariation=200557607865#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_7_50208be7-0a60-4664-affe-2244a25f38cd&element_position=7&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 257
   },
   {
@@ -876,7 +876,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 8,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_774830-MLB122193134687_112026-AB-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4592320910-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-_JM?searchVariation=186408020313#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_8_5fc6f1ab-91c9-470e-9f20-4f499c46e983&element_position=8&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4592320910-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-_JM?searchVariation=186408020313#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_8_50208be7-0a60-4664-affe-2244a25f38cd&element_position=8&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 331
   },
   {
@@ -886,7 +886,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 9,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_914288-MLB119935520173_102026-AB-camiseta-tech-light-insider-masculino.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4232914111-camiseta-tech-light-insider-masculino-_JM?searchVariation=191389087215#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_9_5fc6f1ab-91c9-470e-9f20-4f499c46e983&element_position=9&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4232914111-camiseta-tech-light-insider-masculino-_JM?searchVariation=191389087215#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_9_50208be7-0a60-4664-affe-2244a25f38cd&element_position=9&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 330
   },
   {
@@ -1060,14 +1060,14 @@
     "id": 405
   },
   {
-    "name": "Cadeira de Carro Infantil All Stages 2.0 Isofix Preto Litet",
-    "price": 683,
+    "name": "Carrinho De Passeio Bebê Alça Reversível Fechamento Compacto Bandeja Removível 0-15kg YouTurn Maxi Baby",
+    "price": 408,
     "consultedAt": "05/12/2026",
     "category": "Black Friday",
     "rank": 7,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_836450-MLA100062682691_122025-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/cadeira-de-carro-infantil-all-stages-20-isofix-preto-litet/p/MLB26070781?pdp_filters=item_id%3AMLB6512660456?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 406
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_701948-MLA121288407271_112026-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/carrinho-de-passeio-bebe-alca-reversivel-fechamento-compacto-bandeja-removivel-0-15kg-youturn-maxi-baby/p/MLB45757917?pdp_filters=item_id%3AMLB3963158811?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 411
   },
   {
     "name": "Kit 15 Potes Hermético Cadencia Mantimentos Retangular Cozinha Branco Rishon 22,4 Litros",
@@ -1080,24 +1080,24 @@
     "id": 407
   },
   {
-    "name": "Bicicleta Elétrica Zj Scooter 1003 48v/12ah 500w S/cnh 36km Preto M",
-    "price": 3324,
+    "name": "Sofá Retrátil Reclinável Zurique 2,70m Suede Velut Cinza Molas no Assento - King House",
+    "price": 1719,
     "consultedAt": "05/12/2026",
     "category": "Black Friday",
     "rank": 9,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_751325-MLB119641999312_112026-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/bicicleta-eletrica-zj-scooter-1003-48v12ah-500w-scnh-36km/up/MLBU3911419772?pdp_filters=item_id%3AMLB6630299228?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 408
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_818268-MLA95681011044_102025-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/sofa-retratil-reclinavel-zurique-270m-suede-velut-cinza-molas-no-assento-king-house/p/MLB27322895?pdp_filters=item_id%3AMLB4170053052?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 412
   },
   {
-    "name": "Micro-ondas Electrolux 23L Branco Efficient com Descongelamento Assistido ME23B",
-    "price": 406,
+    "name": "Parafusadeira e Furadeira de Impacto 3/8\" WAP K21 ID02 2000 mAh",
+    "price": 154,
     "consultedAt": "05/12/2026",
     "category": "Black Friday",
     "rank": 10,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_784743-MLA99443026688_112025-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/micro-ondas-electrolux-23l-branco-efficient-com-descongelamento-assistido-me23b/p/MLB19617678?pdp_filters=item_id%3AMLB3003724516?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 409
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_621555-MLA114663974288_082026-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/parafusadeira-e-furadeira-de-impacto-38-wap-k21-id02-2000-mah/p/MLB28765604?pdp_filters=item_id%3AMLB4514233797?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 413
   },
   {
     "name": "Sanduicheira Grill 2 em 1 Kian 750W Preta",
