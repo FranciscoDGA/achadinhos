@@ -1,7 +1,7 @@
 [
   {
     "name": "Sony PlayStation Store Gift Card R$ 150 (Digital)",
-    "price": 150,
+    "price": 125,
     "consultedAt": "06/12/2026",
     "category": "Games",
     "rank": 1,
@@ -21,7 +21,7 @@
   },
   {
     "name": "Grand Theft Auto 6 Conteudo Digital",
-    "price": 619,
+    "price": 698,
     "consultedAt": "06/12/2026",
     "category": "Games",
     "rank": 3,
@@ -361,7 +361,7 @@
   },
   {
     "name": "Floratta Flores Secretas 75ml O Boticário Feminino",
-    "price": 104,
+    "price": 105,
     "consultedAt": "06/12/2026",
     "category": "Beleza e Cuidado Pessoal",
     "rank": 7,
@@ -720,11 +720,21 @@
     "id": 72
   },
   {
+    "name": "Whey Protein Growth Concentrado 1kg Sabor Baunilha",
+    "price": 177,
+    "consultedAt": "06/12/2026",
+    "category": "Esportes e Fitness",
+    "rank": 3,
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_824274-MLA98770399871_112025-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/whey-protein-growth-concentrado-1kg-sabor-baunilha/p/MLB18953093?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 422
+  },
+  {
     "name": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Morango x 1kg",
     "price": 99,
     "consultedAt": "06/12/2026",
     "category": "Esportes e Fitness",
-    "rank": 3,
+    "rank": 4,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_608162-MLA112813208483_062026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/proteina-max-titanium-whey-pro-concetrado-em-po-sabor-morango-x-1kg/p/MLB6087971?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 74
@@ -734,7 +744,7 @@
     "price": 134,
     "consultedAt": "06/12/2026",
     "category": "Esportes e Fitness",
-    "rank": 4,
+    "rank": 5,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_927988-MLA99469885866_112025-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-morango-dark-lab/p/MLB40182325?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 124
@@ -744,7 +754,7 @@
     "price": 74,
     "consultedAt": "06/12/2026",
     "category": "Esportes e Fitness",
-    "rank": 5,
+    "rank": 6,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_819000-MLA101180020755_122025-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-chocolate-x-1kg/p/MLB18725403?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 76
@@ -754,7 +764,7 @@
     "price": 21,
     "consultedAt": "06/12/2026",
     "category": "Esportes e Fitness",
-    "rank": 6,
+    "rank": 7,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_697835-MLA117269994412_102026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/creatina-monohidratada-max-titanium-sem-sabor-100g/p/MLB18630341?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 325
@@ -764,20 +774,10 @@
     "price": 43,
     "consultedAt": "06/12/2026",
     "category": "Esportes e Fitness",
-    "rank": 7,
+    "rank": 8,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_653067-MLA110738695437_042026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/mineralvitamina-bodyaction-nutri-science-magnesio-e-inositol-taurina-melatonina-210g-em-po-sabor-maracuja-x-210g/p/MLB35959035?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 326
-  },
-  {
-    "name": "Whey Protein Growth Concentrado 1kg Sabor Baunilha",
-    "price": 177,
-    "consultedAt": "06/12/2026",
-    "category": "Esportes e Fitness",
-    "rank": 8,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_824274-MLA98770399871_112025-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/whey-protein-growth-concentrado-1kg-sabor-baunilha/p/MLB18953093?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 422
   },
   {
     "name": "Creatina 100% Pura 60 Cápsulas Integralmédica",
@@ -815,8 +815,8 @@
     "consultedAt": "06/12/2026",
     "category": "Calçados, Roupas e Bolsas",
     "rank": 2,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_977148-MLB118261469421_092026-AB-tnis-kappa-park-20-original-unissex-caminhada-academia.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4049279695-tnis-kappa-park-20-original-unissex-caminhada-academia-_JM?searchVariation=190844890685#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_2_9460890b-7c96-4d8c-a260-e0405a2457ce&element_position=2&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_636204-MLB92283366432_092025-AB-tnis-kappa-park-20-original-unissex-caminhada-academia.webp",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4049279695-tnis-kappa-park-20-original-unissex-caminhada-academia-_JM?searchVariation=190844890751#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_2_79a4ead9-1823-4d23-ba70-532a0ae77f1d&element_position=2&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 83
   },
   {
@@ -826,7 +826,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 3,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_913708-MLB79953362788_102024-AB-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4096917772-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida-_JM?searchVariation=180150326585#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_3_9460890b-7c96-4d8c-a260-e0405a2457ce&element_position=3&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4096917772-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida-_JM?searchVariation=180150326585#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_3_79a4ead9-1823-4d23-ba70-532a0ae77f1d&element_position=3&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 328
   },
   {
@@ -836,7 +836,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 4,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_797944-MLB82978249605_032025-AB-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2794030545-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra-_JM?searchVariation=187166422263#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_4_9460890b-7c96-4d8c-a260-e0405a2457ce&element_position=4&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2794030545-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra-_JM?searchVariation=187166422265#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_4_79a4ead9-1823-4d23-ba70-532a0ae77f1d&element_position=4&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 183
   },
   {
@@ -856,7 +856,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 6,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-AB-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_JM?searchVariation=189768033735#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_6_9460890b-7c96-4d8c-a260-e0405a2457ce&element_position=6&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_JM?searchVariation=189768033735#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_6_79a4ead9-1823-4d23-ba70-532a0ae77f1d&element_position=6&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 88
   },
   {
@@ -865,8 +865,8 @@
     "consultedAt": "06/12/2026",
     "category": "Calçados, Roupas e Bolsas",
     "rank": 7,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_698189-MLB117166353073_092026-AB-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5532075156-tnis-kappa-pulse-rx-unissex-corrida-conforto-_JM?searchVariation=200557607847#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_7_9460890b-7c96-4d8c-a260-e0405a2457ce&element_position=7&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_747746-MLB114087021168_072026-AB-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5532075156-tnis-kappa-pulse-rx-unissex-corrida-conforto-_JM?searchVariation=200557607875#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_7_79a4ead9-1823-4d23-ba70-532a0ae77f1d&element_position=7&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 257
   },
   {
@@ -876,7 +876,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 8,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_774830-MLB122193134687_112026-AB-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4592320910-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-_JM?searchVariation=186408020319#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_8_9460890b-7c96-4d8c-a260-e0405a2457ce&element_position=8&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4592320910-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-_JM?searchVariation=186408020315#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_8_79a4ead9-1823-4d23-ba70-532a0ae77f1d&element_position=8&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 331
   },
   {
@@ -886,7 +886,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 9,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_914288-MLB119935520173_102026-AB-camiseta-tech-light-insider-masculino.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4232914111-camiseta-tech-light-insider-masculino-_JM?searchVariation=191389087211#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_9_9460890b-7c96-4d8c-a260-e0405a2457ce&element_position=9&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4232914111-camiseta-tech-light-insider-masculino-_JM?searchVariation=191389087215#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_9_79a4ead9-1823-4d23-ba70-532a0ae77f1d&element_position=9&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 330
   },
   {
@@ -1020,13 +1020,23 @@
     "id": 429
   },
   {
+    "name": "Relógio Technos Masculino Aço Inoxidável Prata Preto 2115UCB/1P Militar Analógico Calendário Caixa Redonda 43mm Aro Giratório Esportivo Casual Elegante Resistente à Água 50 Metros Máquina Japonesa",
+    "price": 202,
+    "consultedAt": "06/12/2026",
+    "category": "Black Friday",
+    "rank": 3,
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_975976-MLA120736416072_112026-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/relogio-technos-masculino-aco-inoxidavel-prata-preto-2115ucb1p-militar-analogico-calendario-caixa-redonda-43mm-aro-giratorio-esportivo-casual-elegante-resistente-agua-50-metros-maquina-japonesa/p/MLB62889390?pdp_filters=item_id%3AMLB6012032540?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 441
+  },
+  {
     "name": "Extensão Coibeu Wkc-541 10 Tomadas 2m 4 Usb Bivolt",
     "price": 34,
     "consultedAt": "06/12/2026",
     "category": "Black Friday",
-    "rank": 3,
+    "rank": 4,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_649347-MLB91577241345_092025-AB-extenso-coibeu-wkc-541-10-tomadas-2m-4-usb-bivolt.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3694788200-extenso-coibeu-wkc-541-10-tomadas-2m-4-usb-bivolt-_JM?searchVariation=177901078452#polycard_client=site-merch-be&element_position=3&container_id=MLB779362-1&navigation_id=products-carousel-1786567539713_3_19a2e7dc-26e9-49da-9981-34f670d9844b&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-3694788200-extenso-coibeu-wkc-541-10-tomadas-2m-4-usb-bivolt-_JM?searchVariation=177901078452#polycard_client=site-merch-be&element_position=4&container_id=MLB779362-1&navigation_id=products-carousel-1786567539713_4_32b542fe-c816-4895-aaca-3f4e6ddf76fb&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 430
   },
   {
@@ -1034,7 +1044,7 @@
     "price": 68,
     "consultedAt": "06/12/2026",
     "category": "Black Friday",
-    "rank": 4,
+    "rank": 5,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_648315-MLA113252989356_072026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/parafusadeira-furadeira-the-black-tools-tb12a-38-a-bateria-cor-amarelo-frequencia-60hz/p/MLB24076624?pdp_filters=item_id%3AMLB3371578831?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 436
@@ -1044,27 +1054,27 @@
     "price": 331,
     "consultedAt": "06/12/2026",
     "category": "Black Friday",
-    "rank": 5,
+    "rank": 6,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_788885-MLA96080187328_102025-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/quadriciclo-com-pedal-eletrico-6v-som-e-farol-led-rosa-cor-rosa-pink-voltagem-do-carregador-127220v/p/MLB50395312?pdp_filters=item_id%3AMLB4073528845?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 438
   },
   {
-    "name": "Filamento Pla 3d Impressão Pla High Speed Filamento Pla 1kg",
-    "price": 81,
+    "name": "The Adventures Of Elliot The Millennium Tales - Ps5",
+    "price": 152,
     "consultedAt": "06/12/2026",
     "category": "Black Friday",
-    "rank": 6,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_634800-MLB117600152858_102026-AB-filamento-pla-3d-impresso-pla-high-speed-filamento-pla-1kg.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4720737715-filamento-pla-3d-impresso-pla-high-speed-filamento-pla-1kg-_JM?searchVariation=202892078319#polycard_client=site-merch-be&element_position=6&container_id=MLB779362-1&navigation_id=products-carousel-1786567539713_6_19a2e7dc-26e9-49da-9981-34f670d9844b&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 434
+    "rank": 7,
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_701706-MLA111284581655_052026-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/the-adventures-of-elliot-the-millennium-tales-ps5/p/MLB69230798?pdp_filters=item_id%3AMLB4683279821?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 432
   },
   {
     "name": "Furadeira E Parafusadeira De Impacto 2 Baterias 21v 3/8 Tb-21pz Com Jogo De Ferramentas Maleta 134 Peças The Black Tools",
     "price": 232,
     "consultedAt": "06/12/2026",
     "category": "Black Friday",
-    "rank": 7,
+    "rank": 8,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_847756-MLA109775588830_042026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/furadeira-e-parafusadeira-de-impacto-2-baterias-21v-38-tb-21pz-com-jogo-de-ferramentas-maleta-134-pecas-the-black-tools/p/MLB68352385?pdp_filters=item_id%3AMLB6646792098?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 439
@@ -1074,30 +1084,20 @@
     "price": 44,
     "consultedAt": "06/12/2026",
     "category": "Black Friday",
-    "rank": 8,
+    "rank": 9,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_908031-MLA105002843116_012026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/patinete-infantil-luppy-3-rodas-led-dobravel-rosa-maxi-toys/p/MLB64569045?pdp_filters=item_id%3AMLB6188190038?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 431
   },
   {
-    "name": "The Adventures Of Elliot The Millennium Tales - Ps5",
-    "price": 152,
-    "consultedAt": "06/12/2026",
-    "category": "Black Friday",
-    "rank": 9,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_701706-MLA111284581655_052026-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/the-adventures-of-elliot-the-millennium-tales-ps5/p/MLB69230798?pdp_filters=item_id%3AMLB4683279821?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 432
-  },
-  {
-    "name": "Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz",
-    "price": 189,
+    "name": "Jogo De Toalhas 4 Pçs Fio Cardado 100% Algodão Bosco Karsten",
+    "price": 87,
     "consultedAt": "06/12/2026",
     "category": "Black Friday",
     "rank": 10,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_947612-MLA99369632726_112025-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/roku-streaming-stick-para-tv-hdfhd-controle-por-voz/p/MLB54014512?pdp_filters=item_id%3AMLB5605127916?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 440
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_733667-MLA95696781618_102025-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/jogo-de-toalhas-4-pcs-fio-cardado-100-algodao-bosco-karsten/p/MLB54076558?pdp_filters=item_id%3AMLB4172159511?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 442
   },
   {
     "name": "Sanduicheira Grill 2 em 1 Kian 750W Preta",
