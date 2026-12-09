@@ -1,7 +1,7 @@
 [
   {
     "name": "Sony PlayStation Store Gift Card R$ 150 (Digital)",
-    "price": 120,
+    "price": 150,
     "consultedAt": "09/12/2026",
     "category": "Games",
     "rank": 1,
@@ -11,7 +11,7 @@
   },
   {
     "name": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto",
-    "price": 409,
+    "price": 354,
     "consultedAt": "09/12/2026",
     "category": "Games",
     "rank": 2,
@@ -101,7 +101,7 @@
   },
   {
     "name": "Liquidificador Turbo Power Mondial 550W - L-99 FB",
-    "price": 92,
+    "price": 91,
     "consultedAt": "09/12/2026",
     "category": "Eletrodomésticos",
     "rank": 1,
@@ -231,7 +231,7 @@
   },
   {
     "name": "Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável",
-    "price": 286,
+    "price": 309,
     "consultedAt": "09/12/2026",
     "category": "Ferramentas",
     "rank": 4,
@@ -321,11 +321,11 @@
   },
   {
     "name": "Elseve Óleo Extraordinário Nutrição Anti-Frizz 100ml",
-    "price": 32,
+    "price": 35,
     "consultedAt": "09/12/2026",
     "category": "Beleza e Cuidado Pessoal",
     "rank": 3,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_775128-MLA120018457362_112026-AB.webp",
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_929506-MLA120019372290_112026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/elseve-oleo-extraordinario-nutricao-anti-frizz-100ml/p/MLB26080271?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 35
   },
@@ -360,21 +360,11 @@
     "id": 33
   },
   {
-    "name": "Aparador de Pelos Mondial Super Groom 10 BG-03 6W Bivolt — Completo",
-    "price": 115,
-    "consultedAt": "09/12/2026",
-    "category": "Beleza e Cuidado Pessoal",
-    "rank": 7,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_948099-MLA109212540976_042026-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/aparador-de-pelos-mondial-super-groom-10-bg-03-6w-bivolt-completo/p/MLB24001849?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 500
-  },
-  {
     "name": "Kit Principia para Rotina de Skincare Pele Sensível com Protetor Solar FPS 60",
     "price": 98,
     "consultedAt": "09/12/2026",
     "category": "Beleza e Cuidado Pessoal",
-    "rank": 8,
+    "rank": 7,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_761257-MLA108807654621_032026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/kit-principia-para-rotina-de-skincare-pele-sensivel-com-protetor-solar-fps-60/p/MLB53618239?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 315
@@ -384,20 +374,30 @@
     "price": 114,
     "consultedAt": "09/12/2026",
     "category": "Beleza e Cuidado Pessoal",
-    "rank": 9,
+    "rank": 8,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_889465-MLA99767551238_122025-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/floratta-flores-secretas-75ml-o-boticario-feminino/p/MLB62797467?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 201
   },
   {
     "name": "O Boticário Liz Flora Desodorante Colônia 100ml",
-    "price": 100,
+    "price": 99,
     "consultedAt": "09/12/2026",
     "category": "Beleza e Cuidado Pessoal",
-    "rank": 10,
+    "rank": 9,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_837324-MLU75963465495_042024-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/o-boticario-liz-flora-desodorante-colonia-100ml/p/MLB36136752?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 157
+  },
+  {
+    "name": "O Boticário Quasar Blue Desodorante Colônia 100ml",
+    "price": 99,
+    "consultedAt": "09/12/2026",
+    "category": "Beleza e Cuidado Pessoal",
+    "rank": 10,
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_645686-MLA82876911341_032025-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/o-boticario-quasar-blue-desodorante-colonia-100ml/p/MLB39016247?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 515
   },
   {
     "name": "Smartphone Moto g06 4G Tela 6,9 256GB Câmera 50MP Motorola",
@@ -421,7 +421,7 @@
   },
   {
     "name": "Celular Smartphone Samsung A07 4G Dual Chip 256GB 8GB Ram Preto",
-    "price": 1329,
+    "price": 967,
     "consultedAt": "09/12/2026",
     "category": "Celulares e Telefones",
     "rank": 3,
@@ -450,21 +450,11 @@
     "id": 316
   },
   {
-    "name": "iPhone 17 de 256 GB - Lavanda - Distribuidor Autorizado",
-    "price": 5909,
-    "consultedAt": "09/12/2026",
-    "category": "Celulares e Telefones",
-    "rank": 6,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_896332-MLA95400062457_102025-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/iphone-17-de-256gb-lavanda-distribuidor-autorizado/p/MLB1055308835?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 487
-  },
-  {
     "name": "Power Bank Basike 20000mAh Preto, Carga Rápida 22.5W para iPhone e Samsung, Com Cabos Embutidos e Display",
     "price": 144,
     "consultedAt": "09/12/2026",
     "category": "Celulares e Telefones",
-    "rank": 7,
+    "rank": 6,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_719636-MLA99381510294_112025-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/power-bank-basike-20000mah-preto-carga-rapida-225w-para-iphone-e-samsung-com-cabos-embutidos-e-display/p/MLB50592250?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 171
@@ -474,7 +464,7 @@
     "price": 264,
     "consultedAt": "09/12/2026",
     "category": "Celulares e Telefones",
-    "rank": 8,
+    "rank": 7,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_967872-MLA87279987383_072025-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/samsung-galaxy-buds-core-branco/p/MLB52039200?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 375
@@ -484,7 +474,7 @@
     "price": 989,
     "consultedAt": "09/12/2026",
     "category": "Celulares e Telefones",
-    "rank": 9,
+    "rank": 8,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_701453-MLA115696737028_092026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/smartphone-motorola-moto-g37-5g-128gb-4gb-ram-8gb-ram-boost-camera-50mp-com-editor-magico-bateria-de-5200-mah-e-tela-67-120hz-nfc-azul-nautico/p/MLB78889321?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 317
@@ -494,14 +484,24 @@
     "price": 27,
     "consultedAt": "09/12/2026",
     "category": "Celulares e Telefones",
-    "rank": 10,
+    "rank": 9,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_767887-MLA120087704221_102026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/carregador-super-rapido-60w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-fast-plug/p/MLB80706033?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 270
   },
   {
+    "name": "Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram Boost, 50mp Sony Ai Camera Ip68 Nfc - Cinza Vegan Leather",
+    "price": 1799,
+    "consultedAt": "09/12/2026",
+    "category": "Celulares e Telefones",
+    "rank": 10,
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/smartphone-motorola-edge-60-fusion-5g-256gb-8gb-ram8gb-ram-boost-50mp-sony-ai-camera-ip68-nfc-cinza-vegan-leather/p/MLB47245501?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 516
+  },
+  {
     "name": "Sony PlayStation Store Gift Card R$ 150 (Digital)",
-    "price": 120,
+    "price": 150,
     "consultedAt": "09/12/2026",
     "category": "Informática",
     "rank": 1,
@@ -511,7 +511,7 @@
   },
   {
     "name": "Filamento 3D Petg Branco Premium Resistente Impressora 3D Master Print 1,75mm - 1kg",
-    "price": 60,
+    "price": 62,
     "consultedAt": "09/12/2026",
     "category": "Informática",
     "rank": 2,
@@ -541,7 +541,7 @@
   },
   {
     "name": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto",
-    "price": 409,
+    "price": 354,
     "consultedAt": "09/12/2026",
     "category": "Informática",
     "rank": 5,
@@ -720,21 +720,11 @@
     "id": 72
   },
   {
-    "name": "Proteína Adaptogen Science Tasty Whey Gourmet em pó sabor Doce de leite x 900g",
-    "price": 208,
-    "consultedAt": "09/12/2026",
-    "category": "Esportes e Fitness",
-    "rank": 3,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_738007-MLA97316893807_112025-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/proteina-adaptogen-science-tasty-whey-gourmet-em-po-sabor-doce-de-leite-x-900g/p/MLB19592776?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 503
-  },
-  {
     "name": "Whey Protein Concentrado 1kg Morango Dark Lab",
     "price": 136,
     "consultedAt": "09/12/2026",
     "category": "Esportes e Fitness",
-    "rank": 4,
+    "rank": 3,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_927988-MLA99469885866_112025-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-morango-dark-lab/p/MLB40182325?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 124
@@ -744,10 +734,20 @@
     "price": 99,
     "consultedAt": "09/12/2026",
     "category": "Esportes e Fitness",
-    "rank": 5,
+    "rank": 4,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_608162-MLA112813208483_062026-AB.webp",
     "affiliateUrl": "https://www.mercadolivre.com.br/proteina-max-titanium-whey-pro-concetrado-em-po-sabor-morango-x-1kg/p/MLB6087971?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 74
+  },
+  {
+    "name": "Anabolic Mass 28500 3kg Profit Labs Sabor Chocolate",
+    "price": 78,
+    "consultedAt": "09/12/2026",
+    "category": "Esportes e Fitness",
+    "rank": 5,
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_616506-MLA110075703952_042026-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/anabolic-mass-28500-3kg-profit-labs-sabor-chocolate/p/MLB12406685?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 517
   },
   {
     "name": "Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg",
@@ -781,7 +781,7 @@
   },
   {
     "name": "Mineral/Vitamina Bodyaction Nutri Science Magnésio E Inositol Taurina Melatonina 210g em pó sabor Maracujá x 210g",
-    "price": 44,
+    "price": 43,
     "consultedAt": "09/12/2026",
     "category": "Esportes e Fitness",
     "rank": 9,
@@ -791,7 +791,7 @@
   },
   {
     "name": "Creatina 100% Pura 60 Cápsulas Integralmédica",
-    "price": 17,
+    "price": 18,
     "consultedAt": "09/12/2026",
     "category": "Esportes e Fitness",
     "rank": 10,
@@ -806,7 +806,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 1,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_636204-MLB92283366432_092025-AB-tnis-kappa-park-20-original-unissex-caminhada-academia.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4049279695-tnis-kappa-park-20-original-unissex-caminhada-academia-_JM?searchVariation=190844890753#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_1_ed512c0b-249e-4ebe-ad5f-5dbc4c3d58aa&element_position=1&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4049279695-tnis-kappa-park-20-original-unissex-caminhada-academia-_JM?searchVariation=190844890739#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_1_a1d00739-e2a3-4635-8881-25db2a0995dd&element_position=1&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 83
   },
   {
@@ -826,17 +826,17 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 3,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_913708-MLB79953362788_102024-AB-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4096917772-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida-_JM?searchVariation=180150326579#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_3_ed512c0b-249e-4ebe-ad5f-5dbc4c3d58aa&element_position=3&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4096917772-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida-_JM?searchVariation=180150326587#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_3_a1d00739-e2a3-4635-8881-25db2a0995dd&element_position=3&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 328
   },
   {
     "name": "Kit 6 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra",
-    "price": 122,
+    "price": 109,
     "consultedAt": "09/12/2026",
     "category": "Calçados, Roupas e Bolsas",
     "rank": 4,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_797944-MLB82978249605_032025-AB-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2794030545-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra-_JM?searchVariation=187166422265#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_4_ed512c0b-249e-4ebe-ad5f-5dbc4c3d58aa&element_position=4&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2794030545-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra-_JM?searchVariation=187166422261#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_4_a1d00739-e2a3-4635-8881-25db2a0995dd&element_position=4&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 183
   },
   {
@@ -856,7 +856,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 6,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-AB-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_JM?searchVariation=189768033735#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_6_ed512c0b-249e-4ebe-ad5f-5dbc4c3d58aa&element_position=6&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_JM?searchVariation=203477550235#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_6_a1d00739-e2a3-4635-8881-25db2a0995dd&element_position=6&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 88
   },
   {
@@ -866,7 +866,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 7,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_747746-MLB114087021168_072026-AB-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5532075156-tnis-kappa-pulse-rx-unissex-corrida-conforto-_JM?searchVariation=200557607877#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_7_ed512c0b-249e-4ebe-ad5f-5dbc4c3d58aa&element_position=7&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5532075156-tnis-kappa-pulse-rx-unissex-corrida-conforto-_JM?searchVariation=200557607867#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_7_a1d00739-e2a3-4635-8881-25db2a0995dd&element_position=7&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 257
   },
   {
@@ -876,7 +876,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 8,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_811713-MLB111942331663_052026-AB-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4689433023-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-_JM?searchVariation=202350136487#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_8_ed512c0b-249e-4ebe-ad5f-5dbc4c3d58aa&element_position=8&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4689433023-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-_JM?searchVariation=202350136487#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_8_a1d00739-e2a3-4635-8881-25db2a0995dd&element_position=8&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 490
   },
   {
@@ -886,7 +886,7 @@
     "category": "Calçados, Roupas e Bolsas",
     "rank": 9,
     "image": "https://http2.mlstatic.com/D_Q_NP_2X_925439-MLB95522562902_102025-AB-calca-masculina-sarja-premium-esporte-fino-bolso-faca-lycra.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4388911224-calca-masculina-sarja-premium-esporte-fino-bolso-faca-lycra-_JM?searchVariation=179748174786#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_9_ed512c0b-249e-4ebe-ad5f-5dbc4c3d58aa&element_position=9&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4388911224-calca-masculina-sarja-premium-esporte-fino-bolso-faca-lycra-_JM?searchVariation=179748174784#polycard_client=site-merch-be&navigation_id=products-carousel-d4b9d7e2-105d-4cb4-bd82-b6eeea4e86b7_9_a1d00739-e2a3-4635-8881-25db2a0995dd&element_position=9&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
     "id": 449
   },
   {
@@ -1000,104 +1000,104 @@
     "id": 450
   },
   {
-    "name": "Chinelo Havaianas Dual Masculina",
-    "price": 49,
+    "name": "Controle Bluetooth Sem Fio Easysmx X05 Para Pc Android, Cor - Preto",
+    "price": 132,
     "consultedAt": "09/12/2026",
     "category": "Black Friday",
     "rank": 1,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_895611-MLB71856953547_092023-AB-chinelo-havaianas-dual-masculina.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4057042938-chinelo-havaianas-dual-masculina-_JM?searchVariation=178803762424#polycard_client=site-merch-be&element_position=1&container_id=MLB779362-1&navigation_id=products-carousel-1786567539713_1_614565d9-806c-46ce-a3d9-fe050c3b8a88&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 480
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_786044-MLA99920305379_112025-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/controle-bluetooth-sem-fio-easysmx-x05-para-pc-android-cor-preto/p/MLB39106719?pdp_filters=item_id%3AMLB6899289920?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 518
   },
   {
-    "name": "Piscina Inflável Fun Redonda 1400l Com Kit Reparo - Mor",
-    "price": 125,
+    "name": "Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz",
+    "price": 189,
     "consultedAt": "09/12/2026",
     "category": "Black Friday",
     "rank": 2,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_601668-MLA99513235078_112025-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/piscina-inflavel-fun-redonda-1400l-com-kit-reparo-mor/p/MLB10923645?pdp_filters=item_id%3AMLB2062536329?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 473
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_947612-MLA99369632726_112025-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/roku-streaming-stick-para-tv-hdfhd-controle-por-voz/p/MLB54014512?pdp_filters=item_id%3AMLB5605127916?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 519
   },
   {
-    "name": "Notebook ASUS Vivobook Go 15 BR1376WS Celeron Dual Core 8GB RAM 128GB e-MMC Windows 11 Home 15,6\" LED HD",
-    "price": 2115,
+    "name": "Samsung Galaxy Fit3 Smartwatch Tela Amoled 1.6 Bluetooth Monitor Cardíaco Bateria Longa Duração Resistente À Água Cor Prata Branco Prateado",
+    "price": 179,
     "consultedAt": "09/12/2026",
     "category": "Black Friday",
     "rank": 3,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_875883-MLA117367696290_102026-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/notebook-asus-vivobook-go-15-br1376ws-celeron-dual-core-8gb-ram-128gb-e-mmc-windows-11-home-156-led-hd/p/MLB80308457?pdp_filters=item_id%3AMLB7812509332?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 482
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_997127-MLA122479724985_112026-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/samsung-galaxy-fit3-smartwatch-tela-amoled-16-bluetooth-monitor-cardiaco-bateria-longa-duracao-resistente-agua-cor-prata-branco-prateado/p/MLB80271897?pdp_filters=item_id%3AMLB3625139089?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 520
   },
   {
-    "name": "Roçadeira Aparador Grama 2 Baterias 460w Com Acessórios 110v/220v Amarelo",
-    "price": 219,
+    "name": "Chinelo Havaianas Dual Masculina",
+    "price": 59,
     "consultedAt": "09/12/2026",
     "category": "Black Friday",
     "rank": 4,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_777178-MLB114061989485_072026-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/rocadeira-aparador-grama-2-baterias-460w-com-acessorios/up/MLBU4213810524?pdp_filters=item_id%3AMLB7086971254?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 509
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_895611-MLB71856953547_092023-AB-chinelo-havaianas-dual-masculina.webp",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-4057042938-chinelo-havaianas-dual-masculina-_JM?searchVariation=178803762422#polycard_client=site-merch-be&element_position=4&container_id=MLB779362-1&navigation_id=products-carousel-1786567539713_4_05df99d1-01e5-436e-a293-8ca74b349ca0&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 480
   },
   {
-    "name": "Carro Elétrico Infantil Controle Remoto Bateria 6v Marcha Frente/Ré Bluetooth Som Luz Urban Maxi Toys - BRANCO",
-    "price": 444,
+    "name": "Creatina Growth Supplements Monohidratada em pó Sem sabor x 500g",
+    "price": 64,
     "consultedAt": "09/12/2026",
     "category": "Black Friday",
     "rank": 5,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_803047-MLA116816002791_082026-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/carro-eletrico-infantil-controle-remoto-bateria-6v-marcha-frentere-bluetooth-som-luz-urban-maxi-toys-branco/p/MLB78624326?pdp_filters=item_id%3AMLB7538844980?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 510
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_870227-MLA116260093488_092026-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/creatina-growth-supplements-monohidratada-em-po-sem-sabor-x-500g/p/MLB66637233?pdp_filters=item_id%3AMLB4555189589?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 521
   },
   {
-    "name": "Colchão Solteiro Espuma D33 Pillow Top New Millenium Branco",
-    "price": 459,
+    "name": "Celular Samsung Galaxy A17 5G Com IA, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7\", Nfc, Ip54 - Preto",
+    "price": 1034,
     "consultedAt": "09/12/2026",
     "category": "Black Friday",
     "rank": 6,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_872572-MLA113671061763_062026-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/colchao-solteiro-espuma-d33-pillow-top-new-millenium-branco/p/MLB49877564?pdp_filters=item_id%3AMLB5732465216?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 511
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_864503-MLA118251143201_092026-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a17-5g-com-ia-128gb-4gb-ram-cam-de-50mp-tela-de-67-nfc-ip54-preto/p/MLB63335606?pdp_filters=item_id%3AMLB7699928336?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 522
   },
   {
-    "name": "Chinelo Havaianas Brasil Bandeira Bandeirinha Original Cores",
-    "price": 39,
+    "name": "Projetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth Branco 127/220v",
+    "price": 165,
     "consultedAt": "09/12/2026",
     "category": "Black Friday",
     "rank": 7,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_845362-MLB82739607015_022025-AB-chinelo-havaianas-brasil-bandeira-bandeirinha-original-cores.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5300504104-chinelo-havaianas-brasil-bandeira-bandeirinha-original-cores-_JM?searchVariation=187060238765#polycard_client=site-merch-be&element_position=7&container_id=MLB779362-1&navigation_id=products-carousel-1786567539713_7_614565d9-806c-46ce-a3d9-fe050c3b8a88&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 491
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_828936-MLB88748640584_082025-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/projetor-portatil-4k-hd-android-110-smart-wifi-5g-bluetooth/up/MLBU767944712?pdp_filters=item_id%3AMLB3533684445?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 523
   },
   {
-    "name": "Inalador Nebulizador Gtech Bivolt Infantil Adulto Silencioso Branco 127/220v",
+    "name": "Kit 6 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra",
     "price": 109,
     "consultedAt": "09/12/2026",
     "category": "Black Friday",
     "rank": 8,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_771780-MLA106680953163_022026-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/inalador-nebulizador-gtech-bivolt-infantil-adulto-silencioso/up/MLBU1151289661?pdp_filters=item_id%3AMLB3715351316?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 513
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_797944-MLB82978249605_032025-AB-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra.webp",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-2794030545-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra-_JM?searchVariation=187166422261#polycard_client=site-merch-be&element_position=8&container_id=MLB779362-1&navigation_id=products-carousel-1786567539713_8_05df99d1-01e5-436e-a293-8ca74b349ca0&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 524
   },
   {
-    "name": "Escrivaninha Industrial 110cm Mesa Estudo Aparador Pés Aço",
-    "price": 132,
+    "name": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
+    "price": 119,
     "consultedAt": "09/12/2026",
     "category": "Black Friday",
     "rank": 9,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_628642-MLB122386909323_112026-AB-escrivaninha-industrial-110cm-mesa-estudo-aparador-pes-aco.webp",
-    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5392068894-escrivaninha-industrial-110cm-mesa-estudo-aparador-pes-aco-_JM?searchVariation=190404912193#polycard_client=site-merch-be&element_position=9&container_id=MLB779362-1&navigation_id=products-carousel-1786567539713_9_614565d9-806c-46ce-a3d9-fe050c3b8a88&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 514
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_747746-MLB114087021168_072026-AB-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
+    "affiliateUrl": "https://produto.mercadolivre.com.br/MLB-5532075156-tnis-kappa-pulse-rx-unissex-corrida-conforto-_JM?searchVariation=200557607871#polycard_client=site-merch-be&element_position=9&container_id=MLB779362-1&navigation_id=products-carousel-1786567539713_9_05df99d1-01e5-436e-a293-8ca74b349ca0&sid=site-merch?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 525
   },
   {
-    "name": "Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 5200 Mah Tela 6.9 - Bege",
-    "price": 872,
+    "name": "Fone de Ouvido In-ear Bluetooth Para Celular, Tablet e Notebook, Conexão Automática, Resistente à Água e Pó IP55, Ajuste Confortável, Estojo de Carregamento Alta Capacidade, Marca MVPSMART R30 Branco",
+    "price": 56,
     "consultedAt": "09/12/2026",
     "category": "Black Friday",
     "rank": 10,
-    "image": "https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp",
-    "affiliateUrl": "https://www.mercadolivre.com.br/smartphone-motorola-moto-g06-256gb-4gb-ram-e-camera-50mp-com-ai-bateria-de-5200-mah-tela-69-bege/p/MLB55762063?pdp_filters=item_id%3AMLB5765125576?matt_word=trgatyva20230819121948&matt_tool=21540510",
-    "id": 506
+    "image": "https://http2.mlstatic.com/D_Q_NP_2X_976983-MLA88535361462_072025-AB.webp",
+    "affiliateUrl": "https://www.mercadolivre.com.br/fone-de-ouvido-in-ear-bluetooth-para-celular-tablet-e-notebook-conexao-automatica-resistente-agua-e-po-ip55-ajuste-confortavel-estojo-de-carregamento-alta-capacidade-marca-mvpsmart-r30-branco/p/MLB44007277?pdp_filters=item_id%3AMLB8053411996?matt_word=trgatyva20230819121948&matt_tool=21540510",
+    "id": 526
   },
   {
     "name": "Sanduicheira Grill 2 em 1 Kian 750W Preta",
